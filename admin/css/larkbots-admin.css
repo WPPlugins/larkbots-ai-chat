@@ -1,0 +1,284 @@
+.larkbots-onboarding {
+	max-width: 980px;
+}
+
+.larkbots-brand-header {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	margin: 18px 0 20px;
+}
+
+.larkbots-brand-header h1 {
+	margin: 0 0 6px;
+	padding: 0;
+}
+
+.larkbots-brand-logo {
+	display: block;
+	width: 64px;
+	height: 64px;
+	flex: 0 0 64px;
+}
+
+.larkbots-intro {
+	margin: 0;
+	max-width: 760px;
+	font-size: 15px;
+}
+
+.larkbots-status {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 18px 0;
+	padding: 14px 16px;
+	border-left: 4px solid #72aee6;
+	background: #fff;
+	box-shadow: 0 1px 1px rgb(0 0 0 / 4%);
+}
+
+.larkbots-status-success {
+	border-left-color: #00a32a;
+}
+
+.larkbots-status p {
+	margin: 5px 0 0;
+	color: #646970;
+}
+
+.larkbots-dashboard {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	gap: 16px;
+	margin: 20px 0;
+}
+
+.larkbots-knowledge-panel form {
+	margin-top: 16px;
+}
+
+.larkbots-usage-value {
+	display: flex;
+	align-items: baseline;
+	gap: 4px;
+	margin-bottom: 12px;
+	font-size: 16px;
+}
+
+.larkbots-usage-value strong {
+	font-size: 28px;
+}
+
+.larkbots-progress {
+	height: 8px;
+	overflow: hidden;
+	border-radius: 999px;
+	background: #dcdcde;
+}
+
+.larkbots-progress span {
+	display: block;
+	height: 100%;
+	border-radius: inherit;
+	background: #2271b1;
+}
+
+.larkbots-usage-warning .larkbots-progress span {
+	background: #dba617;
+}
+
+.larkbots-usage-exhausted .larkbots-progress span {
+	background: #d63638;
+}
+
+.larkbots-usage-exhausted > p strong,
+.larkbots-usage-exhausted > p:not(.description) {
+	color: #b32d2e;
+}
+
+.larkbots-panel {
+	padding: 22px;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 1px 1px rgb(0 0 0 / 4%);
+}
+
+.larkbots-panel h2 {
+	margin: 0 0 12px;
+}
+
+.larkbots-details {
+	margin: 0;
+}
+
+.larkbots-details > div {
+	display: grid;
+	grid-template-columns: 110px minmax(0, 1fr);
+	gap: 12px;
+	padding: 9px 0;
+	border-top: 1px solid #f0f0f1;
+}
+
+.larkbots-details > div:first-child {
+	border-top: 0;
+}
+
+.larkbots-details dt {
+	color: #646970;
+	font-weight: 600;
+}
+
+.larkbots-details dd {
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.larkbots-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	background: #edfaef;
+	color: #006b1b;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.larkbots-steps {
+	display: grid;
+	gap: 16px;
+	margin-top: 20px;
+}
+
+.larkbots-step {
+	display: grid;
+	grid-template-columns: 48px minmax(0, 1fr);
+	gap: 18px;
+	padding: 24px;
+	border: 1px solid #c3c4c7;
+	border-radius: 8px;
+	background: #fff;
+	box-shadow: 0 1px 1px rgb(0 0 0 / 4%);
+}
+
+.larkbots-step h2 {
+	margin: 2px 0 8px;
+	font-size: 19px;
+}
+
+.larkbots-step-number {
+	display: grid;
+	width: 42px;
+	height: 42px;
+	place-items: center;
+	border-radius: 50%;
+	background: #2271b1;
+	color: #fff;
+	font-size: 20px;
+	font-weight: 600;
+}
+
+.larkbots-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+}
+
+.larkbots-actions-stack {
+	align-items: flex-start;
+	flex-direction: column;
+}
+
+.larkbots-code {
+	max-width: 780px;
+	min-height: 96px;
+	resize: vertical;
+}
+
+.larkbots-toggle {
+	display: block;
+	margin: 16px 0;
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.larkbots-toggle input {
+	margin-right: 5px;
+}
+
+.larkbots-manage {
+	margin-top: 24px;
+	padding-top: 8px;
+	border-top: 1px solid #c3c4c7;
+}
+
+.larkbots-manual {
+	padding: 16px 20px;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	background: #f6f7f7;
+}
+
+.larkbots-manual summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.larkbots-manual-content {
+	padding-top: 12px;
+}
+
+.larkbots-advanced {
+	margin-top: 16px;
+	padding: 16px 20px;
+	border: 1px solid #c3c4c7;
+	border-radius: 6px;
+	background: #f6f7f7;
+}
+
+.larkbots-advanced > summary {
+	cursor: pointer;
+	font-weight: 600;
+}
+
+.larkbots-advanced-content {
+	padding-top: 12px;
+}
+
+.larkbots-advanced .larkbots-manual {
+	margin-top: 16px;
+	background: #fff;
+}
+
+@media screen and (max-width: 600px) {
+	.larkbots-brand-header {
+		align-items: flex-start;
+	}
+
+	.larkbots-brand-logo {
+		width: 52px;
+		height: 52px;
+		flex-basis: 52px;
+	}
+
+	.larkbots-step {
+		grid-template-columns: 1fr;
+		padding: 18px;
+	}
+
+	.larkbots-status {
+		align-items: flex-start;
+		flex-direction: column;
+	}
+
+	.larkbots-dashboard {
+		grid-template-columns: 1fr;
+	}
+
+	.larkbots-details > div {
+		grid-template-columns: 1fr;
+		gap: 4px;
+	}
+}

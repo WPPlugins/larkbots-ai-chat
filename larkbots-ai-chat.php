@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       LarkBots AI Chat
  * Description:       Add the LarkBots AI website chat to your WordPress site without editing code.
- * Version:           1.2.1
+ * Version:           1.3.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            LarkBots
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'LARKBOTS_AI_CHAT_VERSION', '1.2.1' );
+define( 'LARKBOTS_AI_CHAT_VERSION', '1.3.0' );
 define( 'LARKBOTS_AI_CHAT_FILE', __FILE__ );
 define( 'LARKBOTS_AI_CHAT_DIR', plugin_dir_path( __FILE__ ) );
 
@@ -58,3 +58,25 @@ function larkbots_ai_chat_boot() {
 	$widget->register_hooks();
 }
 add_action( 'plugins_loaded', 'larkbots_ai_chat_boot' );
+
+/** Load the bundled admin translation when WordPress has no installed language pack. */
+function larkbots_ai_chat_load_translations() {
+	if ( ! is_admin() ) {
+		return;
+	}
+	$locale = get_user_locale();
+	if ( ! preg_match( '/^[a-z]{2,3}(?:_[A-Za-z0-9]+)*$/D', $locale ) ) {
+		return;
+	}
+	$pack = WP_LANG_DIR . '/plugins/larkbots-ai-chat-' . $locale;
+	if ( is_readable( $pack . '.mo' ) || is_readable( $pack . '.l10n.php' ) ) {
+		return;
+	}
+	$catalog = str_replace( '-', '_', LarkBots_AI_Chat_Connection::connect_locale( $locale ) );
+	$catalog = 'ja_JP' === $catalog ? 'ja' : $catalog;
+	$file    = LARKBOTS_AI_CHAT_DIR . 'languages/larkbots-ai-chat-' . $catalog . '.mo';
+	if ( '' !== $catalog && is_readable( $file ) ) {
+		load_textdomain( 'larkbots-ai-chat', $file, $locale );
+	}
+}
+add_action( 'init', 'larkbots_ai_chat_load_translations' );

@@ -114,7 +114,7 @@ class LarkBots_AI_Chat_Widget {
 			: '';
 
 		$attributes = sprintf(
-			' data-tenant-%1$s="%2$s"%3$s async',
+			' data-tenant-%1$s="%2$s"%3$s data-larkbots-locale="auto" async',
 			esc_attr( $value['identifier_type'] ),
 			esc_attr( $value['tenant_identifier'] ),
 			$installation

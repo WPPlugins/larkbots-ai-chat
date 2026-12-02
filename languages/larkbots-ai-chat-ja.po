@@ -1,0 +1,103 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: LarkBots AI Chat 1.3.0\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "Set up LarkBots AI Chat"
+msgstr "LarkBots AI Chat を設定"
+
+msgid "Connect your account and turn on chat. New users can create a free LarkBots account with Google, Apple, or email during connection."
+msgstr "アカウントを接続してチャットを有効にします。初めての場合は、接続時に Google、Apple、またはメールで無料アカウントを作成できます。"
+
+msgid "A secure LarkBots window will open. Sign in or create a free account, confirm this website, and you will return here automatically."
+msgstr "LarkBots の安全な画面が開きます。ログインまたは無料アカウントを作成し、サイトを確認してください。確認後は自動的にここへ戻ります。"
+
+msgid "Connect LarkBots"
+msgstr "LarkBots に接続"
+
+msgid "Reconnect LarkBots"
+msgstr "LarkBots に再接続"
+
+msgid "Turn on website chat"
+msgstr "サイトのチャットを有効にする"
+
+msgid "Show LarkBots chat on public pages"
+msgstr "公開ページに LarkBots チャットを表示"
+
+msgid "Save settings"
+msgstr "設定を保存"
+
+msgid "Chat is enabled on this WordPress site."
+msgstr "この WordPress サイトでチャットが有効になっています。"
+
+msgid "LarkBots is connected. Website chat is turned off locally."
+msgstr "LarkBots に接続済みです。このサイトのチャットは無効です。"
+
+msgid "Connection"
+msgstr "接続"
+
+msgid "Connected"
+msgstr "接続済み"
+
+msgid "Business"
+msgstr "事業者"
+
+msgid "Website"
+msgstr "ウェブサイト"
+
+msgid "Save website display"
+msgstr "表示設定を保存"
+
+msgid "Website display"
+msgstr "ウェブサイトでの表示"
+
+msgid "Preview chat"
+msgstr "チャットをプレビュー"
+
+msgid "Open Inbox"
+msgstr "受信トレイを開く"
+
+msgid "Get help"
+msgstr "サポートを利用"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "Help"
+msgstr "ヘルプ"
+
+msgid "Test and reply"
+msgstr "テストして返信"
+
+msgid "Site knowledge"
+msgstr "サイトのナレッジ"
+
+msgid "Import this WordPress site"
+msgstr "この WordPress サイトをインポート"
+
+msgid "Update knowledge"
+msgstr "ナレッジを更新"
+
+msgid "AI reply usage"
+msgstr "AI 返信の使用状況"
+
+msgid "View usage and plan"
+msgstr "使用状況とプランを表示"
+
+msgid "LarkBots could not complete the secure connection. Please try again. If the problem continues, use the manual connection option below."
+msgstr "安全な接続を完了できませんでした。再試行するか、下の手動接続をお試しください。"
+
+msgid "Open your website, send a test message, then confirm that it appears in the LarkBots Inbox."
+msgstr "サイトでテストメッセージを送信し、LarkBots の受信トレイに表示されることを確認してください。"
+
+msgid "Manage LarkBots"
+msgstr "LarkBots を管理"
+
+msgid "When enabled, public pages load widget.js from www.larkbots.com. Visitor page URLs, generated identifiers, chat messages, and attachments are processed by LarkBots."
+msgstr "有効にすると公開ページで www.larkbots.com の widget.js を読み込みます。LarkBots はページ URL、生成された識別子、メッセージ、添付ファイルを処理します。"
+
+msgid "Advanced connection tools"
+msgstr "高度な接続設定"

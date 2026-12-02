@@ -149,6 +149,9 @@ class LarkBots_AI_Chat_Admin {
 		$chat_url          = 'https://www.larkbots.com/admin/settings/ai/chat';
 		$appearance_url    = 'https://www.larkbots.com/admin/settings/ai/appearance';
 		$knowledge_url     = 'https://www.larkbots.com/admin/settings/ai/knowledge';
+		$locale            = LarkBots_AI_Chat_Connection::connect_locale( get_user_locale() );
+		$help_prefix       = '' !== $locale && 'en-US' !== $locale ? '/' . strtolower( $locale ) : '';
+		$help_url          = 'https://www.larkbots.com' . $help_prefix . '/help/connect-wordpress';
 		$logo_url          = plugins_url( 'assets/larkbots-logo.png', LARKBOTS_AI_CHAT_FILE );
 		$status_class      = $value['local_enabled'] ? 'larkbots-status larkbots-status-success' : 'larkbots-status';
 		$connected_at      = $value['connected_at'];
@@ -342,7 +345,7 @@ class LarkBots_AI_Chat_Admin {
 							<div class="larkbots-actions">
 								<a class="button" href="<?php echo esc_url( $connect_url ); ?>"><?php echo esc_html__( 'Reconnect LarkBots', 'larkbots-ai-chat' ); ?></a>
 								<a class="button" href="<?php echo esc_url( $chat_url ); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html__( 'Chat behavior settings', 'larkbots-ai-chat' ); ?></a>
-								<a class="button" href="https://www.larkbots.com/help/connect-wordpress" target="_blank" rel="noopener noreferrer"><?php echo esc_html__( 'Get help', 'larkbots-ai-chat' ); ?></a>
+								<a class="button" href="<?php echo esc_url( $help_url ); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html__( 'Get help', 'larkbots-ai-chat' ); ?></a>
 							</div>
 							<details class="larkbots-manual">
 								<summary><?php echo esc_html__( 'Manual connection code', 'larkbots-ai-chat' ); ?></summary>
@@ -416,7 +419,7 @@ class LarkBots_AI_Chat_Admin {
 						<span aria-hidden="true"> · </span>
 						<a href="<?php echo esc_url( $chat_url ); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html__( 'Chat settings', 'larkbots-ai-chat' ); ?></a>
 						<span aria-hidden="true"> · </span>
-						<a href="https://www.larkbots.com/help/connect-wordpress" target="_blank" rel="noopener noreferrer"><?php echo esc_html__( 'Help', 'larkbots-ai-chat' ); ?></a>
+						<a href="<?php echo esc_url( $help_url ); ?>" target="_blank" rel="noopener noreferrer"><?php echo esc_html__( 'Help', 'larkbots-ai-chat' ); ?></a>
 					</p>
 				<?php endif; ?>
 				<p><?php echo esc_html__( 'Use the same LarkBots business account in the merchant App to receive and reply to website conversations.', 'larkbots-ai-chat' ); ?></p>

@@ -68,8 +68,25 @@ class LarkBots_AI_Chat_Connection {
 			'plugin_version'        => LARKBOTS_AI_CHAT_VERSION,
 			'wordpress_version'     => get_bloginfo( 'version' ),
 		);
+		$locale = $this->connect_locale( get_user_locale() );
+		if ( '' !== $locale ) {
+			$query['locale'] = $locale;
+		}
 		wp_safe_redirect( esc_url_raw( add_query_arg( $query, self::CONNECT_URL ) ) );
 		exit;
+	}
+
+	/** Map a WordPress administrator's locale to a supported cloud locale. */
+	public static function connect_locale( $locale ) {
+		$normalized = strtolower( str_replace( '_', '-', $locale ) );
+		$parts      = explode( '-', $normalized );
+		if ( 'zh' === $parts[0] ) {
+			$traditional = in_array( 'hant', $parts, true ) ||
+				( ! in_array( 'hans', $parts, true ) && array_intersect( array( 'tw', 'hk', 'mo' ), $parts ) );
+			return $traditional ? 'zh-TW' : 'zh-CN';
+		}
+		$locales = array( 'en' => 'en-US', 'es' => 'es-US', 'de' => 'de-DE', 'fr' => 'fr-FR', 'pt' => 'pt-BR', 'ja' => 'ja-JP' );
+		return isset( $locales[ $parts[0] ] ) ? $locales[ $parts[0] ] : '';
 	}
 
 	public function maybe_complete() {

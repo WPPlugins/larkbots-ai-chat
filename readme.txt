@@ -4,7 +4,7 @@ Tags: ai chat, live chat, customer support, chatbot, shared inbox
 Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.1
+Stable tag: 1.3.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -66,6 +66,10 @@ Use the LarkBots Web inbox or sign in to the LarkBots merchant App with the same
 No. The plugin validates the official LarkBots embed code, extracts only the public business identifier and identifier type, and stores those two values. It never stores or executes the pasted HTML.
 
 == Changelog ==
+
+= 1.3.0 =
+* Keep the administrator's language through WordPress setup, LarkBots account creation and site confirmation.
+* Use the language of the public page for the hosted chat interface when supported.
 
 = 1.2.1 =
 

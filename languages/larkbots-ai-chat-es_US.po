@@ -1,0 +1,251 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: LarkBots AI Chat 1.3.0\n"
+"Language: es_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "LarkBots AI Chat"
+msgstr "LarkBots AI Chat"
+
+msgid "Settings"
+msgstr "Ajustes"
+
+msgid "Connection"
+msgstr "Conexión"
+
+msgid "Business"
+msgstr "Negocio"
+
+msgid "Website"
+msgstr "Sitio web"
+
+msgid "Connected"
+msgstr "Conectado"
+
+msgid "Connected at"
+msgstr "Conectado el"
+
+msgid "Connect LarkBots"
+msgstr "Conectar LarkBots"
+
+msgid "Reconnect LarkBots"
+msgstr "Volver a conectar LarkBots"
+
+msgid "Set up LarkBots AI Chat"
+msgstr "Configura LarkBots AI Chat"
+
+msgid "Connect your account and turn on chat. New users can create a free LarkBots account with Google, Apple, or email during connection."
+msgstr "Conecta tu cuenta y activa el chat. Si eres nuevo, puedes crear una cuenta gratuita de LarkBots con Google, Apple o correo electrónico al conectarte."
+
+msgid "A secure LarkBots window will open. Sign in or create a free account, confirm this website, and you will return here automatically."
+msgstr "Se abrirá una ventana segura de LarkBots. Inicia sesión o crea una cuenta gratuita y confirma tu sitio web. Volverás aquí automáticamente."
+
+msgid "Turn on website chat"
+msgstr "Activa el chat del sitio"
+
+msgid "Show LarkBots chat on public pages"
+msgstr "Mostrar el chat de LarkBots en las páginas públicas"
+
+msgid "Save settings"
+msgstr "Guardar ajustes"
+
+msgid "Save website display"
+msgstr "Guardar ajustes de visualización"
+
+msgid "Website display"
+msgstr "Visualización en el sitio"
+
+msgid "Chat is enabled on this WordPress site."
+msgstr "El chat está activado en este sitio de WordPress."
+
+msgid "LarkBots is connected. Website chat is turned off locally."
+msgstr "LarkBots está conectado. El chat está desactivado en este sitio."
+
+msgid "This switch controls only whether this WordPress site loads the LarkBots chat widget."
+msgstr "Este interruptor solo controla si este sitio de WordPress carga el chat de LarkBots."
+
+msgid "Preview chat"
+msgstr "Vista previa del chat"
+
+msgid "View website"
+msgstr "Ver sitio web"
+
+msgid "Open Inbox"
+msgstr "Abrir la bandeja de entrada"
+
+msgid "Test and reply"
+msgstr "Prueba el chat y responde"
+
+msgid "Open your website, send a test message, then confirm that it appears in the LarkBots Inbox."
+msgstr "Abre tu sitio, envía un mensaje de prueba y confirma que aparece en la bandeja de entrada de LarkBots."
+
+msgid "Manage LarkBots"
+msgstr "Administrar LarkBots"
+
+msgid "Manage this WordPress site connection and continue setup in LarkBots."
+msgstr "Administra la conexión de este sitio de WordPress y continúa la configuración en LarkBots."
+
+msgid "Chat settings"
+msgstr "Ajustes del chat"
+
+msgid "Customize chat"
+msgstr "Personalizar el chat"
+
+msgid "Chat behavior settings"
+msgstr "Ajustes de comportamiento del chat"
+
+msgid "Global chat behavior and appearance remain managed in LarkBots."
+msgstr "El comportamiento y la apariencia global del chat se administran en LarkBots."
+
+msgid "These settings apply across your connected websites and stay synchronized with the merchant App."
+msgstr "Estos ajustes se aplican a tus sitios conectados y se sincronizan con la aplicación para negocios."
+
+msgid "Use the same LarkBots business account in the merchant App to receive and reply to website conversations."
+msgstr "Usa la misma cuenta de LarkBots en la aplicación para negocios para recibir y responder conversaciones del sitio."
+
+msgid "Site knowledge"
+msgstr "Conocimiento del sitio"
+
+msgid "Add knowledge"
+msgstr "Añadir conocimiento"
+
+msgid "Import this WordPress site"
+msgstr "Importar este sitio de WordPress"
+
+msgid "Update knowledge"
+msgstr "Actualizar conocimiento"
+
+msgid "Imported"
+msgstr "Importado"
+
+#, php-format
+msgid "Last updated %s."
+msgstr "Última actualización: %s."
+
+msgid "Import this site’s public homepage and a few related pages so AI can answer common questions. This uses one knowledge source on your plan."
+msgstr "Importa la página de inicio pública y algunas páginas relacionadas para que la IA pueda responder preguntas frecuentes. Esto usa una fuente de conocimiento de tu plan."
+
+msgid "LarkBots can answer from this site’s public pages. Updating replaces the saved copy for this domain."
+msgstr "LarkBots puede responder con información de las páginas públicas de este sitio. Al actualizar, se reemplaza la copia guardada de este dominio."
+
+msgid "This WordPress site is now available to your LarkBots AI as a knowledge source."
+msgstr "Este sitio de WordPress ya está disponible como fuente de conocimiento para tu IA de LarkBots."
+
+msgid "Reconnect once to authorize secure import for this site."
+msgstr "Vuelve a conectar el sitio una vez para autorizar la importación segura."
+
+msgid "Reconnect LarkBots once to enable secure site knowledge import."
+msgstr "Vuelve a conectar LarkBots una vez para habilitar la importación segura de este sitio."
+
+msgid "LarkBots could not import this site. Check that its public pages are reachable, then try again."
+msgstr "LarkBots no pudo importar este sitio. Comprueba que se pueda acceder a sus páginas públicas y vuelve a intentarlo."
+
+msgid "Knowledge cannot be updated while the LarkBots account is read-only. Renew the subscription and try again."
+msgstr "El conocimiento no se puede actualizar mientras la cuenta esté en modo de solo lectura. Renueva la suscripción y vuelve a intentarlo."
+
+msgid "Your plan has reached its knowledge source limit. Remove a source or change plan before importing this site."
+msgstr "Tu plan alcanzó el límite de fuentes de conocimiento. Quita una fuente o cambia de plan antes de importar el sitio."
+
+msgid "AI reply usage"
+msgstr "Uso de respuestas de IA"
+
+#, php-format
+msgid "%d AI replies remaining"
+msgstr "Quedan %d respuestas de IA"
+
+msgid "AI replies are paused. New questions that need AI will be handed to your team."
+msgstr "Las respuestas de IA están en pausa. Las preguntas nuevas que requieran IA se derivarán a tu equipo."
+
+msgid "Your business is close to its included AI reply limit."
+msgstr "Tu negocio está cerca de alcanzar el límite de respuestas de IA incluido."
+
+#, php-format
+msgid "Resets %s."
+msgstr "Se restablece el %s."
+
+msgid "Unlimited"
+msgstr "Sin límite"
+
+msgid "Business-wide usage shared by every connected website and the merchant App."
+msgstr "El uso del negocio se comparte entre todos los sitios conectados y la aplicación para negocios."
+
+msgid "Usage is available after reconnecting this site with the latest secure connection."
+msgstr "Podrás consultar el uso después de volver a conectar este sitio con la conexión segura más reciente."
+
+msgid "View usage and plan"
+msgstr "Ver uso y plan"
+
+msgid "Advanced connection tools"
+msgstr "Herramientas avanzadas de conexión"
+
+msgid "Reconnect only when changing the LarkBots business or troubleshooting this installation."
+msgstr "Vuelve a conectar solo al cambiar de negocio de LarkBots o al solucionar problemas de esta instalación."
+
+msgid "Changing this code can replace the current local connection. Use one-click reconnect whenever possible."
+msgstr "Cambiar este código puede reemplazar la conexión local. Siempre que sea posible, usa la opción para volver a conectar con un clic."
+
+msgid "Having trouble connecting? Use the manual connection code"
+msgstr "¿Tienes problemas para conectarte? Usa el código de conexión manual"
+
+msgid "Manual connection code"
+msgstr "Código de conexión manual"
+
+msgid "LarkBots connection code"
+msgstr "Código de conexión de LarkBots"
+
+msgid "In LarkBots Chat settings, copy the code under “Embed on your site” and paste it below."
+msgstr "En los ajustes del chat de LarkBots, copia el código de la sección «Insertar en tu sitio» y pégalo abajo."
+
+msgid "Paste the complete LarkBots embed code or business identifier"
+msgstr "Pega el código de inserción completo de LarkBots o el identificador del negocio"
+
+msgid "Paste the complete LarkBots embed code, or a valid LarkBots business identifier."
+msgstr "Pega el código de inserción completo o un identificador válido de LarkBots."
+
+msgid "For safety, the plugin extracts and stores only your public business identifier. It never stores or runs pasted HTML."
+msgstr "Por seguridad, el plugin solo extrae y guarda el identificador público de tu negocio. No guarda ni ejecuta el HTML pegado."
+
+msgid "Complete step 2 before enabling website chat."
+msgstr "Completa el paso 2 antes de activar el chat del sitio."
+
+msgid "LarkBots could not complete the secure connection. Please try again. If the problem continues, use the manual connection option below."
+msgstr "LarkBots no pudo completar la conexión segura. Inténtalo de nuevo. Si el problema continúa, usa la opción de conexión manual."
+
+msgid "Get help"
+msgstr "Obtener ayuda"
+
+msgid "Help"
+msgstr "Ayuda"
+
+msgid "Plugin version"
+msgstr "Versión del plugin"
+
+msgid "Privacy Policy"
+msgstr "Política de privacidad"
+
+msgid "LarkBots Privacy Policy"
+msgstr "Política de privacidad de LarkBots"
+
+msgid "When enabled, public pages load widget.js from www.larkbots.com. Visitor page URLs, generated identifiers, chat messages, and attachments are processed by LarkBots."
+msgstr "Al activar el chat, las páginas públicas cargan widget.js desde www.larkbots.com. LarkBots procesa la URL de la página del visitante, los identificadores generados, los mensajes y los archivos adjuntos."
+
+msgid "When LarkBots AI Chat is configured and enabled, public pages load a script from www.larkbots.com. Visitors who use the chat send the page URL, a generated visitor identifier, messages, and attachments to LarkBots. When the plugin is not configured or is disabled, it does not load that script on public pages."
+msgstr "Cuando LarkBots AI Chat está configurado y activado, las páginas públicas cargan un script de www.larkbots.com. Al usar el chat, se envían a LarkBots la URL de la página, un identificador generado, los mensajes y los adjuntos. Si el plugin está desactivado o sin configurar, las páginas públicas no cargan el script."
+
+msgid "When an administrator opens the connected plugin settings page, the WordPress server requests business-wide AI reply usage from LarkBots with a scoped installation credential and caches the response for ten minutes."
+msgstr "Al abrir los ajustes del plugin conectado, el servidor de WordPress consulta el uso de respuestas de IA con una credencial de instalación de alcance limitado y guarda la respuesta durante diez minutos."
+
+msgid "If an administrator explicitly selects Import this WordPress site or Update knowledge, LarkBots reads a small set of public pages from this connected site and stores their text as the business knowledge source. Drafts, private pages, WordPress users, comments, and media library contents are not sent by the plugin."
+msgstr "Cuando un administrador selecciona «Importar este sitio de WordPress» o «Actualizar conocimiento», LarkBots lee algunas páginas públicas del sitio conectado y guarda su texto como fuente de conocimiento del negocio. El plugin no envía borradores, páginas privadas, usuarios de WordPress, comentarios ni archivos de la biblioteca multimedia."
+
+msgid "You do not have permission to connect LarkBots."
+msgstr "No tienes permiso para conectar LarkBots."
+
+msgid "You do not have permission to import LarkBots knowledge."
+msgstr "No tienes permiso para importar conocimiento en LarkBots."
+
+msgid "You do not have permission to manage LarkBots."
+msgstr "No tienes permiso para administrar LarkBots."
